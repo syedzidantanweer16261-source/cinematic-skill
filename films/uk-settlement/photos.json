@@ -1,5 +1,11 @@
 {
  "grade": "natural",
- "photos": [],
+ "photos": [
+  {"id": "R01", "kind": "photo", "commons": "File:Official portrait of Shabana Mahmood MP crop 2.jpg"},
+  {"id": "R02", "kind": "photo", "commons": "File:Official portrait of Nigel Farage MP crop 3.jpg"},
+  {"id": "R03", "kind": "photo", "commons": "File:Palace of Westminster and Elizabeth Tower 20250522.jpg"},
+  {"id": "R04", "kind": "photo", "commons": "File:Home Office, 2 Marsham Street, London.jpg"},
+  {"id": "R05", "kind": "photo", "commons": "File:Dover White Cliffs 9.jpg"}
+ ],
  "recreations": []
 }
