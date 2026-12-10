@@ -1,6 +1,6 @@
 # Make That Ten: beat table
 
-73 lines, 5:03.6 total, ESTIMATED from letter counts (no voice yet).
+73 lines, 5:02.5 total, ESTIMATED from letter counts (no voice yet).
 
 Hero = the one thing the camera is on (everything else dims). Typed = text drawn in code; a phrase is either typed or shown on a real document, never both.
 
@@ -39,54 +39,54 @@ Hero = the one thing the camera is on (everything else dims). Typed = text drawn
 | 31 | 1:51.5 | 4.8s | Because settlement isn't just a stamp in a passport. It's a path to British citizenship. | passport stamp ILR, arrow to a citizenship card | ILR → CITIZENSHIP |
 | 32 | 1:56.7 | 6.2s | So the government started asking a question: is everyone who's arriving really settling in and contributing? | question card | SETTLING IN? CONTRIBUTING? |
 | 33 | 2:03.4 | 1.9s | And there was another problem too. | camera moves to a new cluster | -- |
-| 34 | 2:05.8 | 6.3s | Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas. | name bar SHABANA MAHMOOD · HOME SECRETARY; stamp FRAUD on a care visa card | SHABANA MAHMOOD · HOME SECRETARY |
-| 35 | 2:12.6 | 3.2s | Some of the doors, it seems, had been left a little too open. | a door drawn ajar | -- |
-| 36 | 2:16.8 | 2.0s | And then, of course, there's politics. | a polling chart | -- |
-| 37 | 2:19.2 | 5.9s | Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly. | name bar NIGEL FARAGE · REFORM UK; poll line rising | NIGEL FARAGE · REFORM UK |
-| 38 | 2:25.6 | 5.4s | For the Labour government, this stopped being just a policy question. It became a political one. | card POLICY flips to POLITICS | POLICY → POLITICS |
-| 39 | 2:32.0 | 1.4s | So, what was their answer? | blank card | -- |
-| 40 | 2:33.8 | 2.1s | A new idea called "earned settlement." | big type EARNED SETTLEMENT | EARNED SETTLEMENT |
-| 41 | 2:36.3 | 4.2s | In Mahmood's words: settlement should not be automatic. It should be earned. | quote card (her words, attributed) | -- |
-| 42 | 2:41.5 | 2.3s | You can think of it a bit like a video game. | a level-select screen | -- |
-| 43 | 2:44.2 | 3.0s | Everyone now starts at level ten. Ten years to settle. | LEVEL 10 tile | LEVEL 10 · 10 YEARS |
-| 44 | 2:47.7 | 1.4s | But there are shortcuts. | shortcut arrows appear | -- |
-| 45 | 2:49.5 | 2.8s | Earn over 50,000 pounds a year? Five years. | tile £50,000+ → 5 YEARS | £50,000+ · 5 YEARS |
-| 46 | 2:52.8 | 2.9s | Over 125,000? Just three. | tile £125,000+ → 3 YEARS | £125,000+ · 3 YEARS |
-| 47 | 2:56.1 | 1.7s | A speed run, if you can afford it. | a stopwatch on the top tile | -- |
-| 48 | 2:58.3 | 1.8s | Care workers get a special pass. | CARE WORKERS tile flips over | CARE WORKERS |
-| 49 | 3:00.5 | 6.1s | They keep the five-year route if they earn at least 25,000 pounds and follow their visa rules. | tile: £25,000+ → 5 YEARS | £25,000+ · 5 YEARS |
-| 50 | 3:07.6 | 1.6s | But there are penalties too. | the board darkens; penalty tiles | -- |
-| 51 | 3:09.6 | 3.4s | Most refugees face twenty years, or ten if they work or study. | tile REFUGEES 20 → 10 | REFUGEES · 20 YEARS |
-| 52 | 3:13.5 | 4.1s | And people who came illegally, like on small boats, could wait up to thirty. | tile ILLEGAL ARRIVAL · UP TO 30 | UP TO 30 YEARS |
-| 53 | 3:18.6 | 2.5s | And here's the part that really upset people. | back to the opening calendar strip | -- |
-| 54 | 3:21.5 | 3.7s | These rules also apply to people who are already living in the UK. | the strip, now labelled ALREADY HERE | ALREADY HERE |
-| 55 | 3:25.6 | 5.9s | Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves. | a finish-line ribbon slides from 5 to 10 | -- |
-| 56 | 3:32.0 | 4.4s | More than half a million people are expected to wait longer than they planned. | counter: 500,000+ | 500,000+ |
-| 57 | 3:37.4 | 1.1s | And people noticed. | settlement grants chart | -- |
-| 58 | 3:39.0 | 8.9s | Settlement grants recently reached their highest level since 2010, with almost 200,000 people trying to get in before the rules change. | bar chart; top bar labelled ~200,000 | SETTLEMENT GRANTS · HIGHEST SINCE 2010 |
-| 59 | 3:48.3 | 3.8s | A bit like a sale ending at midnight. Except the prize is your future. | a SALE ENDS MIDNIGHT tag | SALE ENDS MIDNIGHT |
-| 60 | 3:53.1 | 2.0s | But here's the most surprising part. | back to the net-migration chart | -- |
-| 61 | 3:55.6 | 2.0s | Net migration has already dropped. | the line falls | -- |
-| 62 | 3:58.0 | 8.5s | In the year to June 2026, it fell to around 77,000. The lowest since 1997, if you leave out the Covid years. | counter rolls down to 77,000 | 77,000 |
-| 63 | 4:07.0 | 3.2s | So, if the numbers are already down... why the tough new rules? | 944,000 and 77,000 side by side | -- |
-| 64 | 4:11.2 | 7.4s | The government says it's about the future, about making sure the 1.6 million people in line have truly earned their place. | card GOVERNMENT, pinned to the 1.6M queue | GOVERNMENT |
-| 65 | 4:19.0 | 5.9s | Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy. | card CRITICS | CRITICS |
-| 66 | 4:25.3 | 2.7s | And Reform UK says it still doesn't go far enough. | card REFORM UK | REFORM UK |
-| 67 | 4:28.5 | 9.2s | The official rules are expected in December 2026, with changes starting from January 2027 and continuing into 2028. | timeline extends: DEC 2026 · JAN 2027 · 2028 | DEC 2026 · JAN 2027 · 2028 |
-| 68 | 4:38.7 | 1.1s | So, what do you think? | pull back: the whole board | -- |
-| 69 | 4:40.2 | 2.1s | Is this Britain taking back control? | the CONTROL card lights | -- |
-| 70 | 4:42.7 | 4.3s | Or is it moving the goalposts on people who already built their lives there? | the finish line at 10 lights | -- |
-| 71 | 4:47.5 | 2.8s | Tell me in the comments. I'd genuinely love to know. | end card | -- |
-| 72 | 4:50.7 | 6.8s | And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London. | end card: LIKE · SUBSCRIBE · SHARE | LIKE · SUBSCRIBE · SHARE |
-| 73 | 4:57.9 | 1.2s | See you in the next one. | fade on the board | -- |
+| 34 | 2:05.8 | 7.1s | Home Secretary Shabana Mahmood said there was widespread abuse in parts of the system, especially around care worker visas. | name bar SHABANA MAHMOOD · HOME SECRETARY; stamp FRAUD on a care visa card | SHABANA MAHMOOD · HOME SECRETARY |
+| 35 | 2:13.3 | 3.2s | Some of the doors, it seems, had been left a little too open. | a door drawn ajar | -- |
+| 36 | 2:17.5 | 2.0s | And then, of course, there's politics. | a polling chart | -- |
+| 37 | 2:20.0 | 5.9s | Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly. | name bar NIGEL FARAGE · REFORM UK; poll line rising | NIGEL FARAGE · REFORM UK |
+| 38 | 2:26.3 | 5.4s | For the Labour government, this stopped being just a policy question. It became a political one. | card POLICY flips to POLITICS | POLICY → POLITICS |
+| 39 | 2:32.7 | 1.4s | So, what was their answer? | blank card | -- |
+| 40 | 2:34.6 | 2.1s | A new idea called "earned settlement." | big type EARNED SETTLEMENT | EARNED SETTLEMENT |
+| 41 | 2:37.1 | 4.2s | In Mahmood's words: settlement should not be automatic. It should be earned. | quote card (her words, attributed) | -- |
+| 42 | 2:42.3 | 2.3s | You can think of it a bit like a video game. | a level-select screen | -- |
+| 43 | 2:45.0 | 3.0s | Everyone now starts at level ten. Ten years to settle. | LEVEL 10 tile | LEVEL 10 · 10 YEARS |
+| 44 | 2:48.4 | 1.4s | But there are shortcuts. | shortcut arrows appear | -- |
+| 45 | 2:50.2 | 2.8s | Earn over 50,000 pounds a year? Five years. | tile £50,000+ → 5 YEARS | £50,000+ · 5 YEARS |
+| 46 | 2:53.5 | 2.9s | Over 125,000? Just three. | tile £125,000+ → 3 YEARS | £125,000+ · 3 YEARS |
+| 47 | 2:56.9 | 1.7s | A speed run, if you can afford it. | a stopwatch on the top tile | -- |
+| 48 | 2:59.0 | 1.8s | Care workers get a special pass. | CARE WORKERS tile flips over | CARE WORKERS |
+| 49 | 3:01.3 | 8.3s | They keep the five-year route if they arrived before May 2025, earn at least 25,000 pounds and follow their visa rules. | tile: £25,000+ → 5 YEARS | £25,000+ · 5 YEARS |
+| 50 | 3:10.6 | 1.6s | But there are penalties too. | the board darkens; penalty tiles | -- |
+| 51 | 3:12.6 | 3.4s | Most refugees face twenty years, or ten if they work or study. | tile REFUGEES 20 → 10 | REFUGEES · 20 YEARS |
+| 52 | 3:16.4 | 4.1s | And people who came illegally, like on small boats, could wait up to thirty. | tile ILLEGAL ARRIVAL · UP TO 30 | UP TO 30 YEARS |
+| 53 | 3:21.6 | 2.5s | And here's the part that really upset people. | back to the opening calendar strip | -- |
+| 54 | 3:24.5 | 3.7s | These rules also apply to people who are already living in the UK. | the strip, now labelled ALREADY HERE | ALREADY HERE |
+| 55 | 3:28.6 | 5.9s | Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves. | a finish-line ribbon slides from 5 to 10 | -- |
+| 56 | 3:35.0 | 4.1s | Hundreds of thousands of people could now wait longer than they planned. | a queue of figures pushed back | -- |
+| 57 | 3:40.1 | 1.1s | And people noticed. | settlement grants chart | -- |
+| 58 | 3:41.7 | 8.0s | Settlement grants hit their highest level since 2010: over 240,000 in a year, as people rushed to beat the change. | bar chart; top bar rolls to 240,921 | 240,921 · HIGHEST SINCE 2010 |
+| 59 | 3:50.1 | 3.8s | A bit like a sale ending at midnight. Except the prize is your future. | a SALE ENDS MIDNIGHT tag | SALE ENDS MIDNIGHT |
+| 60 | 3:54.9 | 2.0s | But here's the most surprising part. | back to the net-migration chart | -- |
+| 61 | 3:57.4 | 2.0s | Net migration has already dropped. | the line falls | -- |
+| 62 | 3:59.8 | 8.5s | In the year to June 2026, it fell to around 77,000. The lowest since 1997, if you leave out the Covid years. | counter rolls down to 77,000 | 77,000 |
+| 63 | 4:08.8 | 3.2s | So, if the numbers are already down... why the tough new rules? | 944,000 and 77,000 side by side | -- |
+| 64 | 4:13.0 | 7.4s | The government says it's about the future, about making sure the 1.6 million people in line have truly earned their place. | card GOVERNMENT, pinned to the 1.6M queue | GOVERNMENT |
+| 65 | 4:20.8 | 5.9s | Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy. | card CRITICS | CRITICS |
+| 66 | 4:27.1 | 2.7s | And Reform UK says it still doesn't go far enough. | card REFORM UK | REFORM UK |
+| 67 | 4:30.3 | 6.3s | The first rule changes begin this month, rolling out through 2027 and into 2028. | timeline extends: DEC 2026 · 2027 · 2028 | DEC 2026 · 2027 · 2028 |
+| 68 | 4:37.6 | 1.1s | So, what do you think? | pull back: the whole board | -- |
+| 69 | 4:39.1 | 2.1s | Is this Britain taking back control? | the CONTROL card lights | -- |
+| 70 | 4:41.6 | 4.3s | Or is it moving the goalposts on people who already built their lives there? | the finish line at 10 lights | -- |
+| 71 | 4:46.4 | 2.8s | Tell me in the comments. I'd genuinely love to know. | end card | -- |
+| 72 | 4:49.6 | 6.8s | And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London. | end card: LIKE · SUBSCRIBE · SHARE | LIKE · SUBSCRIBE · SHARE |
+| 73 | 4:56.8 | 1.2s | See you in the next one. | fade on the board | -- |
 
 ## Lint
 
 - line 25: 2021 steps back in time after 2023; after the cold open, story time only moves forward
 - line 25: 2022 steps back in time after 2023; after the cold open, story time only moves forward
+- line 49: 2025 steps back in time after 2030; after the cold open, story time only moves forward
 - line 58: 2010 steps back in time after 2030; after the cold open, story time only moves forward
 - line 62: 2026 steps back in time after 2030; after the cold open, story time only moves forward
 - line 62: 1997 steps back in time after 2030; after the cold open, story time only moves forward
-- line 67: 2026 steps back in time after 2030; after the cold open, story time only moves forward
 - line 67: 2027 steps back in time after 2030; after the cold open, story time only moves forward
 - line 67: 2028 steps back in time after 2030; after the cold open, story time only moves forward
