@@ -1,0 +1,6 @@
+out/
+audio/*
+!audio/timing.json
+!audio/overrides.json
+assets/data/
+assets/prep/

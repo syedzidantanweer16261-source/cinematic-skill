@@ -1,10 +1,11 @@
-{
- "maps": [{
-  "name": "world",
+{"maps": [{
+  "name": "uk",
   "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
   "object": "countries",
-  "projection": {"type": "equirect", "lon0": 10, "lat0": 0},
-  "drop": ["Antarctica"],
-  "places": {"Addis Ababa": [9.03, 38.74], "Bogota": [4.71, -74.07], "Hanoi": [21.03, 105.85]}
- }]
-}
+  "projection": {"type": "albers", "lon0": -3, "lat0": 54.5, "p1": 50, "p2": 59},
+  "keep": ["United Kingdom"],
+  "neighbors": {"source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json", "object": "countries",
+                "keep": ["Ireland", "France", "Belgium", "Netherlands"], "dark": ["Ireland", "France", "Belgium", "Netherlands"], "clip": [-12, 48, 6, 61.5]},
+  "frame": [-11, 49.4, 4.5, 61],
+  "places": {"London": [51.507, -0.128]}
+}]}

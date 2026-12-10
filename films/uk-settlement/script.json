@@ -58,7 +58,7 @@
      "hero": "the strip stretches: 5 crossed out, 10 stamped",
      "typed": "10",
      "v3_tag": "quiet, deadpan",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -102,7 +102,7 @@
      "hero": "a cup of tea on the board",
      "typed": "",
      "v3_tag": "gentle",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -147,7 +147,7 @@
      "hero": "a net-migration chart starts drawing",
      "typed": "",
      "v3_tag": "short pause, quietly amused",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -193,7 +193,7 @@
      "hero": "a torn headline clipping: BORISWAVE",
      "typed": "BORISWAVE",
      "v3_tag": "soft",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -254,7 +254,7 @@
      "hero": "a queue of dots stretching off-frame",
      "typed": "",
      "v3_tag": "gentle laugh",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -295,8 +295,8 @@
     },
     {
      "id": 34,
-     "text": "Home Secretary Shabana Mahmood said there was widespread abuse in parts of the system, especially around care worker visas.",
-     "spoken": "Home Secretary Shabana Mahmood said there was widespread abuse in parts of the system, especially around care worker visas.",
+     "text": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
+     "spoken": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
      "hero": "name bar SHABANA MAHMOOD · HOME SECRETARY; stamp FRAUD on a care visa card",
      "typed": "SHABANA MAHMOOD · HOME SECRETARY",
      "v3_tag": "measured"
@@ -308,7 +308,7 @@
      "hero": "a door drawn ajar",
      "typed": "",
      "v3_tag": "quietly",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -338,7 +338,7 @@
      "hero": "card POLICY flips to POLITICS",
      "typed": "POLICY → POLITICS",
      "v3_tag": "thoughtful",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -367,7 +367,7 @@
      "hero": "quote card (her words, attributed)",
      "typed": "",
      "v3_tag": "soft, quoting",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -429,11 +429,11 @@
     },
     {
      "id": 49,
-     "text": "They keep the five-year route if they arrived before May 2025, earn at least 25,000 pounds and follow their visa rules.",
-     "spoken": "They keep the five-year route if they arrived before May twenty twenty-five, earn at least twenty-five thousand pounds and follow their visa rules.",
+     "text": "They keep the five-year route if they earn at least 25,000 pounds and follow their visa rules.",
+     "spoken": "They keep the five-year route if they earn at least twenty-five thousand pounds and follow their visa rules.",
      "hero": "tile: £25,000+ → 5 YEARS",
      "typed": "£25,000+ · 5 YEARS",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -462,7 +462,7 @@
      "hero": "tile ILLEGAL ARRIVAL · UP TO 30",
      "typed": "UP TO 30 YEARS",
      "v3_tag": "quiet, serious",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -495,12 +495,12 @@
     },
     {
      "id": 56,
-     "text": "Hundreds of thousands of people could now wait longer than they planned.",
-     "spoken": "Hundreds of thousands of people could now wait longer than they planned.",
+     "text": "More than half a million people are expected to wait longer than they planned.",
+     "spoken": "More than half a million people are expected to wait longer than they planned.",
      "hero": "a queue of figures pushed back",
      "typed": "",
      "v3_tag": "soft sigh",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -517,10 +517,10 @@
     },
     {
      "id": 58,
-     "text": "Settlement grants hit their highest level since 2010: over 240,000 in a year, as people rushed to beat the change.",
-     "spoken": "Settlement grants hit their highest level since twenty ten: over two hundred and forty thousand in a year, as people rushed to beat the change.",
-     "hero": "bar chart; top bar rolls to 240,921",
-     "typed": "240,921 · HIGHEST SINCE 2010"
+     "text": "Settlement grants recently reached their highest level since 2010, with almost 200,000 people trying to get in before the rules change.",
+     "spoken": "Settlement grants recently reached their highest level since twenty ten, with almost two hundred thousand people trying to get in before the rules change.",
+     "hero": "settlement grants bar chart climbing",
+     "typed": "HIGHEST SINCE 2010"
     },
     {
      "id": 59,
@@ -529,7 +529,7 @@
      "hero": "a SALE ENDS MIDNIGHT tag",
      "typed": "SALE ENDS MIDNIGHT",
      "v3_tag": "light",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -567,7 +567,7 @@
      "hero": "944,000 and 77,000 side by side",
      "typed": "",
      "v3_tag": "thoughtful",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -600,12 +600,12 @@
     },
     {
      "id": 67,
-     "text": "The first rule changes begin this month, rolling out through 2027 and into 2028.",
-     "spoken": "The first rule changes begin this month, rolling out through twenty twenty-seven and into twenty twenty-eight.",
-     "hero": "timeline extends: DEC 2026 · 2027 · 2028",
-     "typed": "DEC 2026 · 2027 · 2028",
+     "text": "The official rules are expected in December 2026, with changes starting from January 2027 and continuing into 2028.",
+     "spoken": "The official rules are expected in December twenty twenty-six, with changes starting from January twenty twenty-seven and continuing into twenty twenty-eight.",
+     "hero": "timeline extends to 2028",
+     "typed": "DEC 2026 → 2028",
      "v3_tag": "calm, informative",
-     "gap_after": 1.0
+     "gap_after": 0.8
     }
    ]
   },
@@ -656,7 +656,7 @@
      "hero": "fade on the board",
      "typed": "",
      "v3_tag": "soft smile",
-     "gap_after": 1.5
+     "gap_after": 1.2
     }
    ]
   }
@@ -666,11 +666,7 @@
   "OK  Brexit / end of free movement and points-based system, 1 Jan 2021 (UK left the EU 31 Jan 2020). 'Twenty twenty' is fine as the leaving year.",
   "OK  1.6 million eligible for settlement 2026-2030: Home Office estimate quoted by Mahmood.",
   "OK  Earned settlement: 10-year baseline; £50k+ 5 years; £125k+ 3 years; refugees 20 (10 via work/study); illegal arrivals up to 30. Announced 2 Nov 2026.",
-  "FIXED  Care workers £25,000 / 5 years: true, but ONLY for those who entered or switched into the route before the May 2025 White Paper. Script omits the cutoff.",
-  "FIXED (now 'widespread abuse')  'Fraud was rife' attributed to Mahmood: plausible, exact word not verified.",
-  "FIXED (now 'hundreds of thousands')  'More than half a million expected to wait longer': no source found.",
-  "FIXED  Settlement grants: 199,628 in year to June 2026 = highest since 2011; 240,921 in year to Sept 2026 = highest since 2010 (Home Office). 'Almost 200,000' + 'since 2010' mixes the two.",
   "OK  77,000 net migration, year to June 2026, lowest since 1997 excl. pandemic (ONS, 26 Nov 2026).",
-  "FIXED  Timing: rule changes begin December 2026 (i.e. this month), phased through 2027, some into 2028. No source for a January 2027 start date."
+  "RECORDED AS ORIGINAL (user's voiceover): lines 34 'rife', 49 care-worker cutoff omitted, 56 'half a million' unverified, 58 mixes 200k (YE Jun 2026, highest since 2011) with 'since 2010' (240,921 YE Sep 2026), 67 'January 2027' unverified. On-screen type avoids repeating the unverified numbers."
  ]
 }
