@@ -216,8 +216,8 @@ def build_film(doc):
     # ============ T04 the boom: 944,000 ============
     CX, CY = 26500, -6000
     base = CY + 2300
-    film.add(BigText("NET MIGRATION", CX, CY - 3000, 420, L(17) + 0.6, grunge=False))
-    film.add(Bars(CX - 1800, base, [(944000, "YEAR TO MARCH 2023", W(18, "up") - 0.1)], 3300 / 944000,
+    film.add(BigText("NET MIGRATION", CX - 1800, CY - 2300, 380, L(17) + 0.6, grunge=False))
+    film.add(Bars(CX - 1800, base, [(944000, "YEAR TO MARCH 2023", L(18) + 0.3)], 3300 / 944000,
                   title=None, t_in=L(17) + 0.4, hi={0: HILITE}))
     sky = [3, 5, 8, 4, 10, 6, 13, 7, 4, 9, 5, 11, 6, 3, 8]
     film.add(DotField(dots_grid(CX + 300, base - 60, 30, 0, 125, skyline=[s for s in sky for _ in (0, 1)]),
@@ -225,8 +225,8 @@ def build_film(doc):
     for k, (title, word) in enumerate((("CARE", "hospitals"), ("STUDY", "Students"), ("FAMILY", "Families"))):
         film.add(Card(CX - 3000 + 3000 * k, CY + 3500, 2600, 1100, W(21, word) - 0.1, title=title, accent=HILITE, title_size=330))
     film.add(BigText("“BORISWAVE”", CX + 2400, CY - 1500, 700, W(22, "Boris") - 0.1, rgb=WHITE, bar=RED, bar_h=0.92, hit=0.6))
-    S(L(17) + 0.5, CX - 3500, CY - 200, 0.45, 0.3)
-    S(W(18, "up") + 0.4, CX - 1800, CY - 500, 0.58, -0.3)
+    S(L(17) + 0.5, CX - 1800, CY - 700, 0.5, 0.3)
+    S(L(18) + 0.8, CX - 1800, CY - 600, 0.56, -0.3)
     S(E(18), CX - 1700, CY - 900, 0.6, -0.2)
     S(W(19, "nine") + 0.3, CX - 1800, CY - 1300, 0.72, 0.3)
     S(E(19), CX - 1700, CY - 1200, 0.76, 0.2)
@@ -257,7 +257,7 @@ def build_film(doc):
     S(W(25, "twenty") + 0.3, QX - 600, QY + 500, 0.56, -0.3)
     S(E(25), QX + 600, QY + 600, 0.55, -0.1)
     S(W(26, "twenty") + 0.3, QX, QY + 2300, 0.62, 0.3)
-    S(L(27) + 0.6, RX, QY - 500, 0.66, -0.2)
+    S(L(27) + 0.6, RX, QY, 0.66, -0.2)
     S(W(28, "One") + 0.4, RX, QY + 200, 0.62, 0.3)
     S(E(28), RX, QY + 300, 0.66, 0.2)
     S(L(29) + 0.3, RX - 1000, QY + 1500, 0.5, -0.2)
@@ -349,7 +349,7 @@ def build_film(doc):
     film.add(Card(NX + 2300, NY, 3800, 2000, W(52, "illegally") - 0.15, title="UP TO 30", lines=["Illegal arrivals", "e.g. small boats"],
                   rgb=TILE_RED, text_rgb=CREAM, accent=RED, title_size=380, body_size=170))
     film.add(PenMark("ellipse", NX + 1800, NY - 470, 2600, 760, t_in=W(52, "thirty") - 0.1, dur=0.5, width=28, rgb=HILITE))
-    S(L(50) + 0.4, NX, NY - 1200, 0.56, 0.3, strength=0.65)
+    S(L(50) + 0.4, NX, NY - 1600, 0.6, 0.3, strength=0.65)
     S(W(51, "refugees") + 0.3, NX - 2300, NY, 0.76, -0.3, strength=0.65)
     S(W(52, "illegally") + 0.3, NX + 2300, NY, 0.76, 0.3, strength=0.65)
     S(E(52), NX + 2200, NY - 200, 0.8, 0.2, strength=0.65)
@@ -371,11 +371,11 @@ def build_film(doc):
     # ============ T12 the rush ============
     GX, GY = 26500, 7000
     film.add(BigText("THE RUSH", GX, GY - 2300, 420, L(57) + 0.2, rgb=HILITE, grunge=False))
-    film.add(Counter(GX, GY - 200, 1000, 199_628, W(58, "two") - 0.1, dur=1.5, caption="SETTLEMENT GRANTS · YEAR TO JUNE 2026"))
+    film.add(Counter(GX, GY - 200, 1000, 199_628, L(58) + 0.2, dur=W(58, "two") - L(58) + 0.4, caption="SETTLEMENT GRANTS · YEAR TO JUNE 2026"))
     film.add(PenMark("arrow", GX - 3000, GY - 1700, 2400, 700, t_in=L(58) + 0.3, dur=0.8, width=30, rot=-20, rgb=HILITE))
     film.add(Stamp("ENDS MIDNIGHT", GX + 1800, GY + 1700, size=230, rot=-8, t_in=W(59, "midnight")))
-    S(L(57) + 0.4, GX, GY - 400, 0.5, 0.2)
-    S(W(58, "two") + 0.4, GX, GY - 500, 0.72, -0.2)
+    S(L(57) + 0.4, GX, GY - 1300, 0.55, 0.2)
+    S(L(58) + 0.6, GX, GY - 500, 0.66, -0.2)
     S(E(58), GX, GY - 400, 0.7, -0.1)
     S(W(59, "midnight") + 0.3, GX + 700, GY + 500, 0.55, 0.3)
     S(E(59), GX + 700, GY + 500, 0.57, 0.2)
@@ -431,6 +431,13 @@ def build_film(doc):
     S(W(72, "like") + 0.3, FX, FY + 300, 0.56, 0.0)
     S(E(72), FX, FY + 300, 0.58, 0.1)
     S(film.duration, FX, FY + 200, 0.5, 0.0, strength=0.4)
+    # sound moments placed by hand
+    film.cue("boom", L(9) + 0.4, 0.55)
+    film.cue("riser", L(40) - 1.3, 0.45, dur=1.2)
+    film.cue("riser", L(60) - 1.1, 0.35, dur=1.0)
+    film.cue("clock", L(59), 0.5, dur=3)
+    film.cue("boom", W(7, "ten"), 0.4)
+    film.room_tone = [[0, L(6)], [E(7) + 0.3, film.duration]]
     emit_with_holds(film, keys)
     return film
 
