@@ -56,7 +56,7 @@ The UK is rewriting the rules on who gets to stay permanently. Most migrants wil
 📝 Clarifications
 • The care worker 5-year route applies to those who entered or switched into the route before May 2025.
 • Settlement grants: 199,628 in the year to June 2026 (highest since 2011); 240,921 in the year to September 2026 (highest since 2010).
-• The first rule changes begin from December 2026 and are being phased in through 2027 and 2028. Exact dates may change once the official Immigration Rules are published.
+• UPDATE (10 Dec 2026): the government has laid the first phase of the rules in Parliament (Statement of Changes HC 791). It covers the Skilled Worker route only: the 10-year standard starts on 27 January 2027, with a transitional 5-year route for some people. Rules for dependants, the 3-year route and other visa routes are due in later phases through 2027 and 2028.
 
 📷 Image credits
 • Shabana Mahmood: Richard Townshend, CC BY 3.0, via Wikimedia Commons
@@ -90,7 +90,7 @@ UK immigration, indefinite leave to remain, ILR, earned settlement, UK settlemen
 
 ## Pinned comment
 
-> Quick clarifications: the care worker 5-year route only covers people who joined before May 2025, and the record 200k settlement grants were in the year to June 2026 (the 240k figure for the year to September is the highest since 2010). Rules are still being phased in, so dates may shift.
+> Quick clarifications: the care worker 5-year route only covers people who joined before May 2025, and the record 200k settlement grants were in the year to June 2026 (the 240k figure for the year to September is the highest since 2010). UPDATE 10 Dec 2026: the first phase is now law-in-waiting (HC 791). For Skilled Workers, the 10-year standard starts 27 January 2027, with a transitional 5-year route for some. Other routes follow in 2027–2028. This isn't legal advice, so check gov.uk or an adviser about your own case.
 >
 > Are you affected by the change? Five years or ten? Tell me below 👇
 
