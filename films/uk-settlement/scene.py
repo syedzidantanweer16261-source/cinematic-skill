@@ -10,7 +10,7 @@ Board layout (x, y centres):
 """
 import skia
 
-from engine import (BigText, Card, Counter, DotField, Film, GeoMap, HILITE, INK, Item, MapPin, PenMark, RED,
+from engine import (BigText, Card, Print, Counter, DotField, Film, GeoMap, HILITE, INK, Item, MapPin, PenMark, RED,
                     Route, Stamp, WHITE, draw_text, ease_in_out, ease_out_cubic, paint, ramp)
 
 CREAM = (246, 243, 236)
@@ -165,7 +165,9 @@ def build_film(doc):
                                goal_t=W(5, "stay") - 0.2, strike_t=W(7, "Actually") + 0.1, extend_t=W(7, "make") - 0.1))
     film.add(Stamp("10 YEARS", strip.cx(9), -40, size=230, rot=-10, t_in=W(7, "ten")))
 
-    S(0.0, MX, MY, 0.42, -0.6, strength=0.25)
+    film.add(Print("ai01_arrival", MX, MY - 5600, 5000, rot=-1.5, t_in=-1, pin=True))
+    S(0.0, MX, MY - 5500, 0.62, -0.8, strength=0.3)
+    S(L(1) + 1.2, MX + 200, MY - 5400, 0.7, -0.5, strength=0.3)
     S(W(1, "UK") + 0.3, lx - 300, ly - 400, 0.62, -0.3)
     S(L(2) + 0.4, -6300, 0, 0.5, 0.4)
     S(E(2) - 0.2, -5300, 100, 0.56, 0.2)
@@ -194,7 +196,9 @@ def build_film(doc):
     S(W(11, "pushed") + 0.3, TX, -3400, 0.66, 0.2)
     S(W(11, "wins") + 0.3, TX + 3200, -3400, 0.66, 0.4)
     S(E(11) + 0.2, TX + 3300, -3400, 0.7, 0.2)
-    S(E(12) - 0.4, TX + 4200, -4300, 0.55, 0.0)
+    film.add(Print("ai02_tea", 7500, -5900, 2600, rot=3, t_in=L(12) - 0.2))
+    S(L(12) + 0.4, 7500, -5900, 0.78, 0.6)
+    S(E(12) + 0.2, 7600, -5900, 0.84, 0.4)
 
     # ============ T03 Brexit: 2020, points-based system, CONTROL ============
     BX, BY = 13000, -6000
@@ -205,7 +209,8 @@ def build_film(doc):
     film.add(Card(BX + 2300, BY + 150, 3900, 1900, L(15) + 0.2, title="POINTS-BASED SYSTEM",
                   lines=["EU free movement: closed", "New rules from 1 Jan 2021"], accent=HILITE, title_size=240, body_size=160))
     film.add(BigText("CONTROL", BX + 6300, BY + 700, 1000, W(16, "control") - 0.05, rgb=INK, bar=HILITE, bar_h=0.92, hit=0.8, shadow=False))
-    S(L(13) + 0.6, BX - 1700, BY + 800, 0.5, -0.3)
+    film.add(Print("r05_dover", BX - 1700, BY - 3000, 3400, rot=-2, t_in=L(13) + 0.1, label="DOVER, 2020", label_t=W(14, "leaves")))
+    S(L(13) + 0.6, BX - 1700, BY - 2400, 0.55, -0.3)
     S(W(14, "twenty") + 0.3, BX - 1700, BY + 500, 0.75, -0.4)
     S(E(14), BX - 1500, BY + 600, 0.72, -0.2)
     S(L(15) + 0.5, BX + 2100, BY + 200, 0.74, 0.3)
@@ -222,8 +227,10 @@ def build_film(doc):
     sky = [3, 5, 8, 4, 10, 6, 13, 7, 4, 9, 5, 11, 6, 3, 8]
     film.add(DotField(dots_grid(CX + 300, base - 60, 30, 0, 125, skyline=[s for s in sky for _ in (0, 1)]),
                       L(20) + 0.2, E(20) - 0.2, rgb=CREAM, r=44))
-    for k, (title, word) in enumerate((("CARE", "hospitals"), ("STUDY", "Students"), ("FAMILY", "Families"))):
-        film.add(Card(CX - 3000 + 3000 * k, CY + 3500, 2600, 1100, W(21, word) - 0.1, title=title, accent=HILITE, title_size=330))
+    for k, (key, title, word) in enumerate((("ai03_care", "CARE", "hospitals"), ("ai04_students", "STUDY", "Students"),
+                                            ("ai05_family", "FAMILY", "Families"))):
+        film.add(Print(key, CX - 3100 + 3100 * k, CY + 3300, 2800, rot=(-2, 1.5, -1)[k], t_in=W(21, word) - 0.15,
+                       label=title, label_t=W(21, word) + 0.2))
     film.add(BigText("“BORISWAVE”", CX + 2400, CY - 1500, 700, W(22, "Boris") - 0.1, rgb=WHITE, bar=RED, bar_h=0.92, hit=0.6))
     S(L(17) + 0.5, CX - 1800, CY - 700, 0.5, 0.3)
     S(L(18) + 0.8, CX - 1800, CY - 600, 0.56, -0.3)
@@ -250,18 +257,19 @@ def build_film(doc):
     RX = 26500
     film.add(BigText("HOME OFFICE ESTIMATE", RX, QY - 900, 260, L(27) + 0.2, rgb=HILITE, grunge=False))
     film.add(Counter(RX, QY + 500, 1000, 1_600_000, W(28, "One") - 0.1, dur=1.6, caption="ELIGIBLE FOR SETTLEMENT BY 2030"))
-    film.add(DotField(dots_grid(RX - 5400, QY + 2400, 88, 3, 125), L(29) - 0.2, E(29) - 0.3, rgb=CREAM, r=40))
+    film.add(Print("r04_home_office", RX + 4700, QY - 100, 2300, rot=2, t_in=L(27) + 0.05, label="HOME OFFICE", label_t=L(27) + 0.5))
+    film.add(Print("ai06_queue", RX - 3800, QY + 2700, 3800, rot=-1.5, t_in=L(29) - 0.1))
     S(L(23) + 0.3, QX, QY - 1000, 0.6, 0.3)
     S(W(24, "five") + 0.3, QX, QY - 900, 0.72, 0.2)
     S(E(24), QX, QY - 600, 0.66, 0.0)
     S(W(25, "twenty") + 0.3, QX - 600, QY + 500, 0.56, -0.3)
     S(E(25), QX + 600, QY + 600, 0.55, -0.1)
     S(W(26, "twenty") + 0.3, QX, QY + 2300, 0.62, 0.3)
-    S(L(27) + 0.6, RX, QY, 0.66, -0.2)
+    S(L(27) + 0.6, RX + 2400, QY + 400, 0.55, -0.2)
     S(W(28, "One") + 0.4, RX, QY + 200, 0.62, 0.3)
     S(E(28), RX, QY + 300, 0.66, 0.2)
-    S(L(29) + 0.3, RX - 1000, QY + 1500, 0.5, -0.2)
-    S(E(29), RX - 2600, QY + 1900, 0.42, -0.4, strength=0.3)
+    S(L(29) + 0.4, RX - 3700, QY + 2600, 0.66, -0.3)
+    S(E(29), RX - 3500, QY + 2500, 0.7, -0.2)
 
     # ============ T06 why it matters: ILR -> citizenship; contributing?; fraud ============
     WX, WY = 38000, 0
@@ -273,10 +281,11 @@ def build_film(doc):
                   accent=HILITE, title_size=330, body_size=260))
     film.add(BigText("SETTLING IN?", WX - 2000, WY + 900, 520, W(32, "settling") - 0.1))
     film.add(BigText("CONTRIBUTING?", WX + 2300, WY + 900, 520, W(32, "contributing") - 0.1))
-    film.add(Card(WX - 2400, WY + 3000, 3600, 1100, W(34, "Shabana") - 0.15, title="SHABANA MAHMOOD", lines=["Home Secretary"],
-                  accent=RED, title_size=250, body_size=160))
+    film.add(Print("r01_mahmood", WX - 3000, WY + 3300, 1500, rot=-2, t_in=W(34, "Shabana") - 0.2,
+                   label="SHABANA MAHMOOD · HOME SECRETARY", label_t=W(34, "Shabana") + 0.3))
+    film.add(Print("ai07_door", WX + 6000, WY + 3300, 2500, rot=1.5, t_in=L(35) + 0.2))
     film.add(Card(WX + 2400, WY + 3000, 3800, 1100, W(34, "care") - 0.3, title="CARE WORKER VISAS", accent=HILITE, title_size=250))
-    film.add(Stamp("FRAUD CONCERNS", WX + 2400, WY + 3050, size=150, rot=-7, t_in=W(34, "rife")))
+    film.add(Stamp("FRAUD CONCERNS", WX + 2400, WY + 3050, size=150, rot=-7, t_in=W(34, "visas") + 0.15))
     film.add(PenMark("ellipse", WX + 2300, WY + 3000, 3900, 1600, t_in=W(35, "open") - 0.4, dur=0.7, width=26, rgb=HILITE))
     S(L(30) + 0.4, WX, WY - 600, 0.48, 0.0, strength=0.3)
     S(W(31, "stamp") + 0.3, WX - 2100, WY - 1400, 0.76, -0.4)
@@ -284,23 +293,24 @@ def build_film(doc):
     S(E(31), WX + 2300, WY - 1400, 0.72, 0.3)
     S(W(32, "settling") + 0.3, WX - 1000, WY + 600, 0.64, -0.2)
     S(E(32), WX + 1000, WY + 700, 0.62, 0.0)
-    S(L(34) + 0.6, WX - 1200, WY + 2800, 0.64, -0.2)
-    S(W(34, "rife") + 0.3, WX + 1500, WY + 3000, 0.66, 0.3)
-    S(W(35, "open") + 0.2, WX + 2300, WY + 3000, 0.74, 0.3)
-    S(E(35), WX + 2200, WY + 2700, 0.7, 0.1)
+    S(W(34, "Shabana") + 0.3, WX - 2700, WY + 3400, 0.7, -0.2)
+    S(W(34, "care") + 0.2, WX + 2000, WY + 3100, 0.66, 0.3)
+    S(L(35) + 0.6, WX + 5600, WY + 3300, 0.72, 0.3)
+    S(E(35), WX + 5700, WY + 3300, 0.76, 0.2)
 
     # ============ T07 politics ============
     PX, PY = 38000, -6000
     film.add(BigText("MEANWHILE, IN THE POLLS", PX, PY - 2700, 380, L(36) + 0.3, grunge=False))
-    film.add(Card(PX - 2600, PY - 500, 3600, 1300, W(37, "Nigel") - 0.15, title="NIGEL FARAGE", lines=["Leader, Reform UK"],
-                  accent=RED, title_size=270, body_size=170))
+    film.add(Print("r03_westminster", PX, PY - 4400, 4600, rot=-1, t_in=L(36) - 0.3))
+    film.add(Print("r02_farage", PX - 2900, PY - 500, 1700, rot=2, t_in=W(37, "Nigel") - 0.2,
+                   label="NIGEL FARAGE · REFORM UK", label_t=W(37, "Nigel") + 0.3))
     film.add(BigText("RISING IN THE POLLS", PX + 2500, PY - 1500, 300, W(37, "rising") - 0.1, rgb=HILITE, grunge=False))
     film.add(PenMark("arrow", PX + 2500, PY - 400, 3400, 700, t_in=W(37, "rising"), dur=0.8, width=34, rot=-14, rgb=HILITE))
     film.add(BigText("POLICY", PX - 2200, PY + 1900, 700, L(38) + 0.3))
     film.add(PenMark("strike", PX - 2200, PY + 1650, 2600, 120, t_in=W(38, "political") - 0.5, dur=0.3, width=40, rgb=RED))
     film.add(BigText("POLITICS", PX + 2300, PY + 1900, 700, W(38, "political") - 0.05, rgb=WHITE, bar=RED, bar_h=0.92, hit=0.6))
-    S(L(36) + 0.6, PX, PY - 1500, 0.55, -0.2, strength=0.3)
-    S(W(37, "Nigel") + 0.3, PX - 2400, PY - 500, 0.7, -0.3)
+    S(L(36) + 0.5, PX, PY - 3800, 0.55, -0.2)
+    S(W(37, "Nigel") + 0.3, PX - 2400, PY - 400, 0.68, -0.3)
     S(W(37, "rising") + 0.3, PX + 1800, PY - 800, 0.6, 0.2)
     S(E(37), PX + 2000, PY - 700, 0.62, 0.1)
     S(L(38) + 0.5, PX - 2000, PY + 1500, 0.66, -0.2)
@@ -365,20 +375,22 @@ def build_film(doc):
     S(W(54, "already") + 0.3, AX, AY - 700, 0.56, 0.2)
     S(W(55, "promise") + 0.2, strip2.cx(4), AY + 600, 0.66, -0.2)
     S(W(55, "quietly") + 1.6, strip2.cx(8), AY + 600, 0.6, 0.3)
-    S(L(56) + 0.5, AX, AY + 400, 0.42, 0.0)
-    S(E(56), AX - 600, AY + 300, 0.44, -0.2)
+    film.add(Print("ai08_finish", AX, AY + 3700, 3800, rot=-1, t_in=L(56) - 0.2))
+    S(L(56) + 0.5, AX, AY + 3400, 0.6, 0.0)
+    S(E(56), AX - 200, AY + 3500, 0.64, -0.2)
 
     # ============ T12 the rush ============
     GX, GY = 26500, 7000
     film.add(BigText("THE RUSH", GX, GY - 2300, 420, L(57) + 0.2, rgb=HILITE, grunge=False))
     film.add(Counter(GX, GY - 200, 1000, 199_628, L(58) + 0.2, dur=W(58, "two") - L(58) + 0.4, caption="SETTLEMENT GRANTS · YEAR TO JUNE 2026"))
     film.add(PenMark("arrow", GX - 3000, GY - 1700, 2400, 700, t_in=L(58) + 0.3, dur=0.8, width=30, rot=-20, rgb=HILITE))
-    film.add(Stamp("ENDS MIDNIGHT", GX + 1800, GY + 1700, size=230, rot=-8, t_in=W(59, "midnight")))
+    film.add(Print("ai09_midnight", GX + 2600, GY + 2500, 2800, rot=2, t_in=L(59) + 0.1))
+    film.add(Stamp("ENDS MIDNIGHT", GX + 2700, GY + 3100, size=230, rot=-8, t_in=W(59, "midnight")))
     S(L(57) + 0.4, GX, GY - 1300, 0.55, 0.2)
     S(L(58) + 0.6, GX, GY - 500, 0.66, -0.2)
     S(E(58), GX, GY - 400, 0.7, -0.1)
-    S(W(59, "midnight") + 0.3, GX + 700, GY + 500, 0.55, 0.3)
-    S(E(59), GX + 700, GY + 500, 0.57, 0.2)
+    S(L(59) + 0.6, GX + 2400, GY + 2500, 0.68, 0.3)
+    S(E(59), GX + 2500, GY + 2600, 0.72, 0.2)
 
     # ============ T13 the drop ============
     DX, DY = 15000, 7000
@@ -425,8 +437,10 @@ def build_film(doc):
     S(E(68) + 0.1, WIDE[0] - 400, WIDE[1], 0.068, 0.2, radius=60000, strength=0.08)
     S(W(69, "control") + 0.1, BX + 6300, BY + 400, 0.36, -0.3)
     S(E(69) + 0.1, BX + 6300, BY + 450, 0.4, -0.2)
+    film.add(Print("ai10_home", strip.cx(5), 2900, 3400, rot=1.5, t_in=W(70, "built") - 0.3))
     S(W(70, "goalposts") + 0.2, strip.cx(8), 300, 0.48, 0.3)
-    S(E(70), strip.cx(8), 350, 0.52, 0.2)
+    S(W(70, "built") + 0.2, strip.cx(5), 2600, 0.6, 0.2)
+    S(E(70) + 0.2, strip.cx(5) + 100, 2700, 0.64, 0.1)
     S(L(71) + 0.6, FX, FY, 0.5, -0.2)
     S(W(72, "like") + 0.3, FX, FY + 300, 0.56, 0.0)
     S(E(72), FX, FY + 300, 0.58, 0.1)

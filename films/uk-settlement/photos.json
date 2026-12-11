@@ -1,11 +1,96 @@
 {
  "grade": "natural",
  "photos": [
-  {"id": "R01", "kind": "photo", "commons": "File:Official portrait of Shabana Mahmood MP crop 2.jpg"},
-  {"id": "R02", "kind": "photo", "commons": "File:Official portrait of Nigel Farage MP crop 3.jpg"},
-  {"id": "R03", "kind": "photo", "commons": "File:Palace of Westminster and Elizabeth Tower 20250522.jpg"},
-  {"id": "R04", "kind": "photo", "commons": "File:Home Office, 2 Marsham Street, London.jpg"},
-  {"id": "R05", "kind": "photo", "commons": "File:Dover White Cliffs 9.jpg"}
+  {
+   "id": "ai01_arrival",
+   "file": "ai01_arrival.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai02_tea",
+   "file": "ai02_tea.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai03_care",
+   "file": "ai03_care.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai04_students",
+   "file": "ai04_students.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai05_family",
+   "file": "ai05_family.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai06_queue",
+   "file": "ai06_queue.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai07_door",
+   "file": "ai07_door.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai08_finish",
+   "file": "ai08_finish.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai09_midnight",
+   "file": "ai09_midnight.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "ai10_home",
+   "file": "ai10_home.jpg",
+   "kind": "photo",
+   "source": "AI illustration (Gemini)"
+  },
+  {
+   "id": "r01_mahmood",
+   "file": "r01_mahmood.jpg",
+   "kind": "photo",
+   "source": "Wikimedia Commons, see credits.md"
+  },
+  {
+   "id": "r02_farage",
+   "file": "r02_farage.jpg",
+   "kind": "photo",
+   "source": "Wikimedia Commons, see credits.md"
+  },
+  {
+   "id": "r03_westminster",
+   "file": "r03_westminster.jpg",
+   "kind": "photo",
+   "source": "Wikimedia Commons, see credits.md"
+  },
+  {
+   "id": "r04_home_office",
+   "file": "r04_home_office.jpg",
+   "kind": "photo",
+   "source": "Wikimedia Commons, see credits.md"
+  },
+  {
+   "id": "r05_dover",
+   "file": "r05_dover.jpg",
+   "kind": "photo",
+   "source": "Wikimedia Commons, see credits.md"
+  }
  ],
  "recreations": []
 }
