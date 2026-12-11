@@ -1,0 +1,672 @@
+{
+ "title": "Make That Ten",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Okay, picture this. You've moved to the UK.",
+     "spoken": "Okay, picture this. You've moved to the UK.",
+     "hero": "a Union Jack luggage tag; the UK on the map",
+     "typed": "",
+     "v3_tag": "soft, curious"
+    },
+    {
+     "id": 2,
+     "text": "You're working hard, paying taxes, and surviving the weather.",
+     "spoken": "You're working hard, paying taxes, and surviving the weather.",
+     "hero": "three stamped cards: WORK · TAX · RAIN",
+     "typed": "WORK · TAX · RAIN"
+    },
+    {
+     "id": 3,
+     "text": "Which, honestly, should count as a qualification on its own.",
+     "spoken": "Which, honestly, should count as a qualification on its own.",
+     "hero": "a mock certificate: SURVIVED THE WEATHER",
+     "typed": "SURVIVED THE WEATHER",
+     "v3_tag": "gentle laugh"
+    },
+    {
+     "id": 4,
+     "text": "You're four years in.",
+     "spoken": "You're four years in.",
+     "hero": "a five-year calendar strip; four boxes ticked",
+     "typed": "YEAR 1 2 3 4 5",
+     "v3_tag": "soft"
+    },
+    {
+     "id": 5,
+     "text": "One more year, and you can apply to stay forever.",
+     "spoken": "One more year, and you can apply to stay forever.",
+     "hero": "box five glows: SETTLEMENT",
+     "typed": "SETTLEMENT"
+    },
+    {
+     "id": 6,
+     "text": "And then the government says...",
+     "spoken": "And then the government says...",
+     "hero": "a Home Office letter slides in (recreation)",
+     "typed": "",
+     "v3_tag": "short pause",
+     "gap_after": 0.7
+    },
+    {
+     "id": 7,
+     "text": "\"Actually, make that ten.\"",
+     "spoken": "Actually, make that ten.",
+     "hero": "the strip stretches: 5 crossed out, 10 stamped",
+     "typed": "10",
+     "v3_tag": "quiet, deadpan",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T02_title",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Yeah. That's really happening.",
+     "spoken": "Yeah. That's really happening.",
+     "hero": "the stamped 10",
+     "typed": "",
+     "v3_tag": "curious"
+    },
+    {
+     "id": 9,
+     "text": "The UK is rewriting the rules on who gets to stay permanently, and a lot of people aren't happy about it.",
+     "spoken": "The UK is rewriting the rules on who gets to stay permanently, and a lot of people aren't happy about it.",
+     "hero": "title card: MAKE THAT TEN",
+     "typed": "MAKE THAT TEN"
+    },
+    {
+     "id": 10,
+     "text": "So today, let's figure out the real story together.",
+     "spoken": "So today, let's figure out the real story together.",
+     "hero": "the board, wide",
+     "typed": "",
+     "v3_tag": "warm"
+    },
+    {
+     "id": 11,
+     "text": "Why did Britain do this? What pushed it there? And who wins, and who loses?",
+     "spoken": "Why did Britain do this? What pushed it there? And who wins, and who loses?",
+     "hero": "three question cards: WHY? · WHAT? · WHO?",
+     "typed": "WHY? · WHAT? · WHO?"
+    },
+    {
+     "id": 12,
+     "text": "Grab your tea. Let's get into it.",
+     "spoken": "Grab your tea. Let's get into it.",
+     "hero": "a cup of tea on the board",
+     "typed": "",
+     "v3_tag": "gentle",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T03_brexit",
+   "lines": [
+    {
+     "id": 13,
+     "text": "To understand this, we need to rewind a little.",
+     "spoken": "To understand this, we need to rewind a little.",
+     "hero": "camera drifts left along a timeline",
+     "typed": "",
+     "v3_tag": "soft, storytelling"
+    },
+    {
+     "id": 14,
+     "text": "2020. Britain leaves the European Union.",
+     "spoken": "Twenty twenty. Britain leaves the European Union.",
+     "hero": "timeline pin 2020",
+     "typed": "2020 · BREXIT",
+     "v3_tag": "curious"
+    },
+    {
+     "id": 15,
+     "text": "Free movement ends, and a new points-based immigration system begins.",
+     "spoken": "Free movement ends, and a new points-based immigration system begins.",
+     "hero": "card: POINTS-BASED SYSTEM",
+     "typed": "POINTS-BASED SYSTEM"
+    },
+    {
+     "id": 16,
+     "text": "The idea was simple. More control.",
+     "spoken": "The idea was simple. More control.",
+     "hero": "big word CONTROL",
+     "typed": "CONTROL",
+     "v3_tag": "thoughtful"
+    },
+    {
+     "id": 17,
+     "text": "But then something unexpected happened.",
+     "spoken": "But then something unexpected happened.",
+     "hero": "a net-migration chart starts drawing",
+     "typed": "",
+     "v3_tag": "short pause, quietly amused",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T04_boom",
+   "lines": [
+    {
+     "id": 18,
+     "text": "Instead of going down, immigration went up. A lot.",
+     "spoken": "Instead of going down, immigration went up. A lot.",
+     "hero": "the chart line climbs steeply",
+     "typed": "NET MIGRATION",
+     "v3_tag": "softly surprised"
+    },
+    {
+     "id": 19,
+     "text": "In the year to March 2023, net migration reached around 944,000 people.",
+     "spoken": "In the year to March twenty twenty-three, net migration reached around nine hundred and forty-four thousand people.",
+     "hero": "counter rolls to 944,000 at the peak",
+     "typed": "944,000",
+     "v3_tag": "slow, gentle"
+    },
+    {
+     "id": 20,
+     "text": "That's almost like a whole new city appearing in one year.",
+     "spoken": "That's almost like a whole new city appearing in one year.",
+     "hero": "a city skyline of dots fills the frame",
+     "typed": "",
+     "v3_tag": "light"
+    },
+    {
+     "id": 21,
+     "text": "People came to work in hospitals and care homes. Students came for universities. Families joined them.",
+     "spoken": "People came to work in hospitals and care homes. Students came for universities. Families joined them.",
+     "hero": "three cards: CARE · STUDY · FAMILY",
+     "typed": "CARE · STUDY · FAMILY",
+     "v3_tag": "conversational"
+    },
+    {
+     "id": 22,
+     "text": "Critics even gave this period a nickname: the \"Boriswave,\" after Prime Minister Boris Johnson.",
+     "spoken": "Critics even gave this period a nickname: the Boriswave, after Prime Minister Boris Johnson.",
+     "hero": "a torn headline clipping: BORISWAVE",
+     "typed": "BORISWAVE",
+     "v3_tag": "soft",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T05_queue",
+   "lines": [
+    {
+     "id": 23,
+     "text": "Now, here's where it gets interesting.",
+     "spoken": "Now, here's where it gets interesting.",
+     "hero": "camera pushes into the calendar strip",
+     "typed": "",
+     "v3_tag": "curious, leaning in"
+    },
+    {
+     "id": 24,
+     "text": "Under the old rules, most of these people could apply for permanent settlement after just five years.",
+     "spoken": "Under the old rules, most of these people could apply for permanent settlement after just five years.",
+     "hero": "the five-year strip again",
+     "typed": "5 YEARS"
+    },
+    {
+     "id": 25,
+     "text": "So, think about it. People who arrived in 2021, 2022, 2023...",
+     "spoken": "So, think about it. People who arrived in twenty twenty-one, twenty twenty-two, twenty twenty-three...",
+     "hero": "arrival years 2021 · 2022 · 2023 slide in",
+     "typed": "2021 · 2022 · 2023",
+     "v3_tag": "thoughtful"
+    },
+    {
+     "id": 26,
+     "text": "start becoming eligible from 2026.",
+     "spoken": "start becoming eligible from twenty twenty-six.",
+     "hero": "arrows carry each year five steps right to 2026",
+     "typed": "2026",
+     "v3_tag": "short pause"
+    },
+    {
+     "id": 27,
+     "text": "And the government's own estimate?",
+     "spoken": "And the government's own estimate?",
+     "hero": "a government report cover (recreation)",
+     "typed": "",
+     "v3_tag": "soft, a little surprised"
+    },
+    {
+     "id": 28,
+     "text": "1.6 million people eligible for settlement by 2030.",
+     "spoken": "One point six million people eligible for settlement by twenty thirty.",
+     "hero": "counter rolls to 1.6 MILLION",
+     "typed": "1.6 MILLION · BY 2030",
+     "v3_tag": "slow"
+    },
+    {
+     "id": 29,
+     "text": "That's not really a queue anymore, is it?",
+     "spoken": "That's not really a queue anymore, is it?",
+     "hero": "a queue of dots stretching off-frame",
+     "typed": "",
+     "v3_tag": "gentle laugh",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T06_why",
+   "lines": [
+    {
+     "id": 30,
+     "text": "So why does that matter so much?",
+     "spoken": "So why does that matter so much?",
+     "hero": "the queue",
+     "typed": "",
+     "v3_tag": "curious"
+    },
+    {
+     "id": 31,
+     "text": "Because settlement isn't just a stamp in a passport. It's a path to British citizenship.",
+     "spoken": "Because settlement isn't just a stamp in a passport. It's a path to British citizenship.",
+     "hero": "passport stamp ILR, arrow to a citizenship card",
+     "typed": "ILR → CITIZENSHIP",
+     "v3_tag": "calm, explaining"
+    },
+    {
+     "id": 32,
+     "text": "So the government started asking a question: is everyone who's arriving really settling in and contributing?",
+     "spoken": "So the government started asking a question: is everyone who's arriving really settling in and contributing?",
+     "hero": "question card",
+     "typed": "SETTLING IN? CONTRIBUTING?",
+     "v3_tag": "thoughtful"
+    },
+    {
+     "id": 33,
+     "text": "And there was another problem too.",
+     "spoken": "And there was another problem too.",
+     "hero": "camera moves to a new cluster",
+     "typed": "",
+     "v3_tag": "soft, leaning in"
+    },
+    {
+     "id": 34,
+     "text": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
+     "spoken": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
+     "hero": "name bar SHABANA MAHMOOD · HOME SECRETARY; stamp FRAUD on a care visa card",
+     "typed": "SHABANA MAHMOOD · HOME SECRETARY",
+     "v3_tag": "measured"
+    },
+    {
+     "id": 35,
+     "text": "Some of the doors, it seems, had been left a little too open.",
+     "spoken": "Some of the doors, it seems, had been left a little too open.",
+     "hero": "a door drawn ajar",
+     "typed": "",
+     "v3_tag": "quietly",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T07_politics",
+   "lines": [
+    {
+     "id": 36,
+     "text": "And then, of course, there's politics.",
+     "spoken": "And then, of course, there's politics.",
+     "hero": "a polling chart",
+     "typed": "",
+     "v3_tag": "curious"
+    },
+    {
+     "id": 37,
+     "text": "Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly.",
+     "spoken": "Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly.",
+     "hero": "name bar NIGEL FARAGE · REFORM UK; poll line rising",
+     "typed": "NIGEL FARAGE · REFORM UK",
+     "v3_tag": "soft, knowing"
+    },
+    {
+     "id": 38,
+     "text": "For the Labour government, this stopped being just a policy question. It became a political one.",
+     "spoken": "For the Labour government, this stopped being just a policy question. It became a political one.",
+     "hero": "card POLICY flips to POLITICS",
+     "typed": "POLICY → POLITICS",
+     "v3_tag": "thoughtful",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T08_earned",
+   "lines": [
+    {
+     "id": 39,
+     "text": "So, what was their answer?",
+     "spoken": "So, what was their answer?",
+     "hero": "blank card",
+     "typed": "",
+     "v3_tag": "calm"
+    },
+    {
+     "id": 40,
+     "text": "A new idea called \"earned settlement.\"",
+     "spoken": "A new idea called earned settlement.",
+     "hero": "big type EARNED SETTLEMENT",
+     "typed": "EARNED SETTLEMENT"
+    },
+    {
+     "id": 41,
+     "text": "In Mahmood's words: settlement should not be automatic. It should be earned.",
+     "spoken": "In Mahmood's words: settlement should not be automatic. It should be earned.",
+     "hero": "quote card (her words, attributed)",
+     "typed": "",
+     "v3_tag": "soft, quoting",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T09_levels",
+   "lines": [
+    {
+     "id": 42,
+     "text": "You can think of it a bit like a video game.",
+     "spoken": "You can think of it a bit like a video game.",
+     "hero": "a level-select screen",
+     "typed": "",
+     "v3_tag": "gentle, playful"
+    },
+    {
+     "id": 43,
+     "text": "Everyone now starts at level ten. Ten years to settle.",
+     "spoken": "Everyone now starts at level ten. Ten years to settle.",
+     "hero": "LEVEL 10 tile",
+     "typed": "LEVEL 10 · 10 YEARS"
+    },
+    {
+     "id": 44,
+     "text": "But there are shortcuts.",
+     "spoken": "But there are shortcuts.",
+     "hero": "shortcut arrows appear",
+     "typed": "",
+     "v3_tag": "softly amused"
+    },
+    {
+     "id": 45,
+     "text": "Earn over 50,000 pounds a year? Five years.",
+     "spoken": "Earn over fifty thousand pounds a year? Five years.",
+     "hero": "tile £50,000+ → 5 YEARS",
+     "typed": "£50,000+ · 5 YEARS"
+    },
+    {
+     "id": 46,
+     "text": "Over 125,000? Just three.",
+     "spoken": "Over a hundred and twenty-five thousand? Just three.",
+     "hero": "tile £125,000+ → 3 YEARS",
+     "typed": "£125,000+ · 3 YEARS"
+    },
+    {
+     "id": 47,
+     "text": "A speed run, if you can afford it.",
+     "spoken": "A speed run, if you can afford it.",
+     "hero": "a stopwatch on the top tile",
+     "typed": "",
+     "v3_tag": "light"
+    },
+    {
+     "id": 48,
+     "text": "Care workers get a special pass.",
+     "spoken": "Care workers get a special pass.",
+     "hero": "CARE WORKERS tile flips over",
+     "typed": "CARE WORKERS",
+     "v3_tag": "warm"
+    },
+    {
+     "id": 49,
+     "text": "They keep the five-year route if they earn at least 25,000 pounds and follow their visa rules.",
+     "spoken": "They keep the five-year route if they earn at least twenty-five thousand pounds and follow their visa rules.",
+     "hero": "tile: £25,000+ → 5 YEARS",
+     "typed": "£25,000+ · 5 YEARS",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T10_penalties",
+   "lines": [
+    {
+     "id": 50,
+     "text": "But there are penalties too.",
+     "spoken": "But there are penalties too.",
+     "hero": "the board darkens; penalty tiles",
+     "typed": "",
+     "v3_tag": "softer, slower"
+    },
+    {
+     "id": 51,
+     "text": "Most refugees face twenty years, or ten if they work or study.",
+     "spoken": "Most refugees face twenty years, or ten if they work or study.",
+     "hero": "tile REFUGEES 20 → 10",
+     "typed": "REFUGEES · 20 YEARS"
+    },
+    {
+     "id": 52,
+     "text": "And people who came illegally, like on small boats, could wait up to thirty.",
+     "spoken": "And people who came illegally, like on small boats, could wait up to thirty.",
+     "hero": "tile ILLEGAL ARRIVAL · UP TO 30",
+     "typed": "UP TO 30 YEARS",
+     "v3_tag": "quiet, serious",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T11_retro",
+   "lines": [
+    {
+     "id": 53,
+     "text": "And here's the part that really upset people.",
+     "spoken": "And here's the part that really upset people.",
+     "hero": "back to the opening calendar strip",
+     "typed": "",
+     "v3_tag": "soft, curious"
+    },
+    {
+     "id": 54,
+     "text": "These rules also apply to people who are already living in the UK.",
+     "spoken": "These rules also apply to people who are already living in the UK.",
+     "hero": "the strip, now labelled ALREADY HERE",
+     "typed": "ALREADY HERE",
+     "v3_tag": "short pause"
+    },
+    {
+     "id": 55,
+     "text": "Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves.",
+     "spoken": "Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves.",
+     "hero": "a finish-line ribbon slides from 5 to 10",
+     "typed": "",
+     "v3_tag": "gentle, empathetic"
+    },
+    {
+     "id": 56,
+     "text": "More than half a million people are expected to wait longer than they planned.",
+     "spoken": "More than half a million people are expected to wait longer than they planned.",
+     "hero": "a queue of figures pushed back",
+     "typed": "",
+     "v3_tag": "soft sigh",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T12_rush",
+   "lines": [
+    {
+     "id": 57,
+     "text": "And people noticed.",
+     "spoken": "And people noticed.",
+     "hero": "settlement grants chart",
+     "typed": "",
+     "v3_tag": "quietly amused"
+    },
+    {
+     "id": 58,
+     "text": "Settlement grants recently reached their highest level since 2010, with almost 200,000 people trying to get in before the rules change.",
+     "spoken": "Settlement grants recently reached their highest level since twenty ten, with almost two hundred thousand people trying to get in before the rules change.",
+     "hero": "settlement grants bar chart climbing",
+     "typed": "HIGHEST SINCE 2010"
+    },
+    {
+     "id": 59,
+     "text": "A bit like a sale ending at midnight. Except the prize is your future.",
+     "spoken": "A bit like a sale ending at midnight. Except the prize is your future.",
+     "hero": "a SALE ENDS MIDNIGHT tag",
+     "typed": "SALE ENDS MIDNIGHT",
+     "v3_tag": "light",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T13_twist",
+   "lines": [
+    {
+     "id": 60,
+     "text": "But here's the most surprising part.",
+     "spoken": "But here's the most surprising part.",
+     "hero": "back to the net-migration chart",
+     "typed": "",
+     "v3_tag": "curious, soft"
+    },
+    {
+     "id": 61,
+     "text": "Net migration has already dropped.",
+     "spoken": "Net migration has already dropped.",
+     "hero": "the line falls",
+     "typed": "",
+     "v3_tag": "short pause"
+    },
+    {
+     "id": 62,
+     "text": "In the year to June 2026, it fell to around 77,000. The lowest since 1997, if you leave out the Covid years.",
+     "spoken": "In the year to June twenty twenty-six, it fell to around seventy-seven thousand. The lowest since nineteen ninety-seven, if you leave out the Covid years.",
+     "hero": "counter rolls down to 77,000",
+     "typed": "77,000",
+     "v3_tag": "softly surprised"
+    },
+    {
+     "id": 63,
+     "text": "So, if the numbers are already down... why the tough new rules?",
+     "spoken": "So, if the numbers are already down... why the tough new rules?",
+     "hero": "944,000 and 77,000 side by side",
+     "typed": "",
+     "v3_tag": "thoughtful",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T14_debate",
+   "lines": [
+    {
+     "id": 64,
+     "text": "The government says it's about the future, about making sure the 1.6 million people in line have truly earned their place.",
+     "spoken": "The government says it's about the future, about making sure the one point six million people in line have truly earned their place.",
+     "hero": "card GOVERNMENT, pinned to the 1.6M queue",
+     "typed": "GOVERNMENT",
+     "v3_tag": "calm, balanced"
+    },
+    {
+     "id": 65,
+     "text": "Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy.",
+     "spoken": "Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy.",
+     "hero": "card CRITICS",
+     "typed": "CRITICS",
+     "v3_tag": "soft"
+    },
+    {
+     "id": 66,
+     "text": "And Reform UK says it still doesn't go far enough.",
+     "spoken": "And Reform UK says it still doesn't go far enough.",
+     "hero": "card REFORM UK",
+     "typed": "REFORM UK",
+     "v3_tag": "gentle"
+    },
+    {
+     "id": 67,
+     "text": "The official rules are expected in December 2026, with changes starting from January 2027 and continuing into 2028.",
+     "spoken": "The official rules are expected in December twenty twenty-six, with changes starting from January twenty twenty-seven and continuing into twenty twenty-eight.",
+     "hero": "timeline extends to 2028",
+     "typed": "DEC 2026 → 2028",
+     "v3_tag": "calm, informative",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T15_close",
+   "lines": [
+    {
+     "id": 68,
+     "text": "So, what do you think?",
+     "spoken": "So, what do you think?",
+     "hero": "pull back: the whole board",
+     "typed": "",
+     "v3_tag": "reflective, soft"
+    },
+    {
+     "id": 69,
+     "text": "Is this Britain taking back control?",
+     "spoken": "Is this Britain taking back control?",
+     "hero": "the CONTROL card lights",
+     "typed": ""
+    },
+    {
+     "id": 70,
+     "text": "Or is it moving the goalposts on people who already built their lives there?",
+     "spoken": "Or is it moving the goalposts on people who already built their lives there?",
+     "hero": "the finish line at 10 lights",
+     "typed": ""
+    },
+    {
+     "id": 71,
+     "text": "Tell me in the comments. I'd genuinely love to know.",
+     "spoken": "Tell me in the comments. I'd genuinely love to know.",
+     "hero": "end card",
+     "typed": "",
+     "v3_tag": "warm, to camera"
+    },
+    {
+     "id": 72,
+     "text": "And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London.",
+     "spoken": "And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London.",
+     "hero": "end card: LIKE · SUBSCRIBE · SHARE",
+     "typed": "LIKE · SUBSCRIBE · SHARE"
+    },
+    {
+     "id": 73,
+     "text": "See you in the next one.",
+     "spoken": "See you in the next one.",
+     "hero": "fade on the board",
+     "typed": "",
+     "v3_tag": "soft smile",
+     "gap_after": 1.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "OK  944,000 net migration, year to March 2023: ONS revised estimate (May 2025 revision).",
+  "OK  Brexit / end of free movement and points-based system, 1 Jan 2021 (UK left the EU 31 Jan 2020). 'Twenty twenty' is fine as the leaving year.",
+  "OK  1.6 million eligible for settlement 2026-2030: Home Office estimate quoted by Mahmood.",
+  "OK  Earned settlement: 10-year baseline; £50k+ 5 years; £125k+ 3 years; refugees 20 (10 via work/study); illegal arrivals up to 30. Announced 2 Nov 2026.",
+  "OK  77,000 net migration, year to June 2026, lowest since 1997 excl. pandemic (ONS, 26 Nov 2026).",
+  "RECORDED AS ORIGINAL (user's voiceover): lines 34 'rife', 49 care-worker cutoff omitted, 56 'half a million' unverified, 58 mixes 200k (YE Jun 2026, highest since 2011) with 'since 2010' (240,921 YE Sep 2026), 67 'January 2027' unverified. On-screen type avoids repeating the unverified numbers."
+ ]
+}

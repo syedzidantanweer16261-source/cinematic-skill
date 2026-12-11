@@ -1,0 +1,665 @@
+{
+  "total_duration": 281.851,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "Okay, picture this. You've moved to the UK.",
+      "vo": "Okay, picture this. You've moved to the UK.",
+      "start": 0.9,
+      "end": 3.845,
+      "duration": 2.945
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "You're working hard, paying taxes, and surviving the weather.",
+      "vo": "You're working hard, paying taxes, and surviving the weather.",
+      "start": 4.145,
+      "end": 8.426,
+      "duration": 4.282
+    },
+    {
+      "id": 3,
+      "scene": "T01_cold_open",
+      "caption": "Which, honestly, should count as a qualification on its own.",
+      "vo": "Which, honestly, should count as a qualification on its own.",
+      "start": 8.726,
+      "end": 11.626,
+      "duration": 2.9
+    },
+    {
+      "id": 4,
+      "scene": "T01_cold_open",
+      "caption": "You're four years in.",
+      "vo": "You're four years in.",
+      "start": 11.926,
+      "end": 12.945,
+      "duration": 1.019
+    },
+    {
+      "id": 5,
+      "scene": "T01_cold_open",
+      "caption": "One more year, and you can apply to stay forever.",
+      "vo": "One more year, and you can apply to stay forever.",
+      "start": 13.245,
+      "end": 15.898,
+      "duration": 2.653
+    },
+    {
+      "id": 6,
+      "scene": "T01_cold_open",
+      "caption": "And then the government says...",
+      "vo": "And then the government says...",
+      "start": 16.198,
+      "end": 17.494,
+      "duration": 1.296
+    },
+    {
+      "id": 7,
+      "scene": "T01_cold_open",
+      "caption": "\"Actually, make that ten.\"",
+      "vo": "Actually, make that ten.",
+      "start": 18.194,
+      "end": 19.75,
+      "duration": 1.556
+    },
+    {
+      "id": 8,
+      "scene": "T02_title",
+      "caption": "Yeah. That's really happening.",
+      "vo": "Yeah. That's really happening.",
+      "start": 20.55,
+      "end": 22.706,
+      "duration": 2.156
+    },
+    {
+      "id": 9,
+      "scene": "T02_title",
+      "caption": "The UK is rewriting the rules on who gets to stay permanently, and a lot of people aren't happy about it.",
+      "vo": "The UK is rewriting the rules on who gets to stay permanently, and a lot of people aren't happy about it.",
+      "start": 23.006,
+      "end": 28.749,
+      "duration": 5.743
+    },
+    {
+      "id": 10,
+      "scene": "T02_title",
+      "caption": "So today, let's figure out the real story together.",
+      "vo": "So today, let's figure out the real story together.",
+      "start": 29.049,
+      "end": 31.649,
+      "duration": 2.599
+    },
+    {
+      "id": 11,
+      "scene": "T02_title",
+      "caption": "Why did Britain do this? What pushed it there? And who wins, and who loses?",
+      "vo": "Why did Britain do this? What pushed it there? And who wins, and who loses?",
+      "start": 31.949,
+      "end": 36.432,
+      "duration": 4.483
+    },
+    {
+      "id": 12,
+      "scene": "T02_title",
+      "caption": "Grab your tea. Let's get into it.",
+      "vo": "Grab your tea. Let's get into it.",
+      "start": 36.732,
+      "end": 38.392,
+      "duration": 1.659
+    },
+    {
+      "id": 13,
+      "scene": "T03_brexit",
+      "caption": "To understand this, we need to rewind a little.",
+      "vo": "To understand this, we need to rewind a little.",
+      "start": 39.192,
+      "end": 41.488,
+      "duration": 2.296
+    },
+    {
+      "id": 14,
+      "scene": "T03_brexit",
+      "caption": "2020. Britain leaves the European Union.",
+      "vo": "Twenty twenty. Britain leaves the European Union.",
+      "start": 41.788,
+      "end": 44.517,
+      "duration": 2.73
+    },
+    {
+      "id": 15,
+      "scene": "T03_brexit",
+      "caption": "Free movement ends, and a new points-based immigration system begins.",
+      "vo": "Free movement ends, and a new points-based immigration system begins.",
+      "start": 44.817,
+      "end": 48.544,
+      "duration": 3.727
+    },
+    {
+      "id": 16,
+      "scene": "T03_brexit",
+      "caption": "The idea was simple. More control.",
+      "vo": "The idea was simple. More control.",
+      "start": 48.844,
+      "end": 50.884,
+      "duration": 2.04
+    },
+    {
+      "id": 17,
+      "scene": "T03_brexit",
+      "caption": "But then something unexpected happened.",
+      "vo": "But then something unexpected happened.",
+      "start": 51.184,
+      "end": 53.013,
+      "duration": 1.828
+    },
+    {
+      "id": 18,
+      "scene": "T04_boom",
+      "caption": "Instead of going down, immigration went up. A lot.",
+      "vo": "Instead of going down, immigration went up. A lot.",
+      "start": 53.813,
+      "end": 57.29,
+      "duration": 3.477
+    },
+    {
+      "id": 19,
+      "scene": "T04_boom",
+      "caption": "In the year to March 2023, net migration reached around 944,000 people.",
+      "vo": "In the year to March twenty twenty-three, net migration reached around nine hundred and forty-four thousand people.",
+      "start": 57.59,
+      "end": 63.384,
+      "duration": 5.795
+    },
+    {
+      "id": 20,
+      "scene": "T04_boom",
+      "caption": "That's almost like a whole new city appearing in one year.",
+      "vo": "That's almost like a whole new city appearing in one year.",
+      "start": 63.684,
+      "end": 66.347,
+      "duration": 2.663
+    },
+    {
+      "id": 21,
+      "scene": "T04_boom",
+      "caption": "People came to work in hospitals and care homes. Students came for universities. Families joined them.",
+      "vo": "People came to work in hospitals and care homes. Students came for universities. Families joined them.",
+      "start": 66.647,
+      "end": 71.808,
+      "duration": 5.161
+    },
+    {
+      "id": 22,
+      "scene": "T04_boom",
+      "caption": "Critics even gave this period a nickname: the \"Boriswave,\" after Prime Minister Boris Johnson.",
+      "vo": "Critics even gave this period a nickname: the Boriswave, after Prime Minister Boris Johnson.",
+      "start": 72.108,
+      "end": 77.135,
+      "duration": 5.027
+    },
+    {
+      "id": 23,
+      "scene": "T05_queue",
+      "caption": "Now, here's where it gets interesting.",
+      "vo": "Now, here's where it gets interesting.",
+      "start": 77.935,
+      "end": 79.638,
+      "duration": 1.704
+    },
+    {
+      "id": 24,
+      "scene": "T05_queue",
+      "caption": "Under the old rules, most of these people could apply for permanent settlement after just five years.",
+      "vo": "Under the old rules, most of these people could apply for permanent settlement after just five years.",
+      "start": 79.938,
+      "end": 84.739,
+      "duration": 4.801
+    },
+    {
+      "id": 25,
+      "scene": "T05_queue",
+      "caption": "So, think about it. People who arrived in 2021, 2022, 2023...",
+      "vo": "So, think about it. People who arrived in twenty twenty-one, twenty twenty-two, twenty twenty-three...",
+      "start": 85.039,
+      "end": 90.873,
+      "duration": 5.834
+    },
+    {
+      "id": 26,
+      "scene": "T05_queue",
+      "caption": "start becoming eligible from 2026.",
+      "vo": "start becoming eligible from twenty twenty-six.",
+      "start": 91.173,
+      "end": 94.191,
+      "duration": 3.018
+    },
+    {
+      "id": 27,
+      "scene": "T05_queue",
+      "caption": "And the government's own estimate?",
+      "vo": "And the government's own estimate?",
+      "start": 94.491,
+      "end": 97.146,
+      "duration": 2.655
+    },
+    {
+      "id": 28,
+      "scene": "T05_queue",
+      "caption": "1.6 million people eligible for settlement by 2030.",
+      "vo": "One point six million people eligible for settlement by twenty thirty.",
+      "start": 97.446,
+      "end": 101.442,
+      "duration": 3.996
+    },
+    {
+      "id": 29,
+      "scene": "T05_queue",
+      "caption": "That's not really a queue anymore, is it?",
+      "vo": "That's not really a queue anymore, is it?",
+      "start": 101.742,
+      "end": 103.7,
+      "duration": 1.958
+    },
+    {
+      "id": 30,
+      "scene": "T06_why",
+      "caption": "So why does that matter so much?",
+      "vo": "So why does that matter so much?",
+      "start": 104.5,
+      "end": 106.055,
+      "duration": 1.554
+    },
+    {
+      "id": 31,
+      "scene": "T06_why",
+      "caption": "Because settlement isn't just a stamp in a passport. It's a path to British citizenship.",
+      "vo": "Because settlement isn't just a stamp in a passport. It's a path to British citizenship.",
+      "start": 106.355,
+      "end": 110.608,
+      "duration": 4.253
+    },
+    {
+      "id": 32,
+      "scene": "T06_why",
+      "caption": "So the government started asking a question: is everyone who's arriving really settling in and contributing?",
+      "vo": "So the government started asking a question: is everyone who's arriving really settling in and contributing?",
+      "start": 110.908,
+      "end": 117.008,
+      "duration": 6.1
+    },
+    {
+      "id": 33,
+      "scene": "T06_why",
+      "caption": "And there was another problem too.",
+      "vo": "And there was another problem too.",
+      "start": 117.308,
+      "end": 118.74,
+      "duration": 1.432
+    },
+    {
+      "id": 34,
+      "scene": "T06_why",
+      "caption": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
+      "vo": "Home Secretary Shabana Mahmood said fraud in parts of the system was rife, especially around care worker visas.",
+      "start": 119.04,
+      "end": 125.203,
+      "duration": 6.162
+    },
+    {
+      "id": 35,
+      "scene": "T06_why",
+      "caption": "Some of the doors, it seems, had been left a little too open.",
+      "vo": "Some of the doors, it seems, had been left a little too open.",
+      "start": 125.503,
+      "end": 129.024,
+      "duration": 3.522
+    },
+    {
+      "id": 36,
+      "scene": "T07_politics",
+      "caption": "And then, of course, there's politics.",
+      "vo": "And then, of course, there's politics.",
+      "start": 129.824,
+      "end": 132.151,
+      "duration": 2.327
+    },
+    {
+      "id": 37,
+      "scene": "T07_politics",
+      "caption": "Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly.",
+      "vo": "Nigel Farage and his party, Reform UK, were rising in the polls and talking about immigration constantly.",
+      "start": 132.451,
+      "end": 137.669,
+      "duration": 5.218
+    },
+    {
+      "id": 38,
+      "scene": "T07_politics",
+      "caption": "For the Labour government, this stopped being just a policy question. It became a political one.",
+      "vo": "For the Labour government, this stopped being just a policy question. It became a political one.",
+      "start": 137.969,
+      "end": 144.112,
+      "duration": 6.142
+    },
+    {
+      "id": 39,
+      "scene": "T08_earned",
+      "caption": "So, what was their answer?",
+      "vo": "So, what was their answer?",
+      "start": 144.912,
+      "end": 146.689,
+      "duration": 1.778
+    },
+    {
+      "id": 40,
+      "scene": "T08_earned",
+      "caption": "A new idea called \"earned settlement.\"",
+      "vo": "A new idea called earned settlement.",
+      "start": 146.989,
+      "end": 149.154,
+      "duration": 2.164
+    },
+    {
+      "id": 41,
+      "scene": "T08_earned",
+      "caption": "In Mahmood's words: settlement should not be automatic. It should be earned.",
+      "vo": "In Mahmood's words: settlement should not be automatic. It should be earned.",
+      "start": 149.454,
+      "end": 153.818,
+      "duration": 4.364
+    },
+    {
+      "id": 42,
+      "scene": "T09_levels",
+      "caption": "You can think of it a bit like a video game.",
+      "vo": "You can think of it a bit like a video game.",
+      "start": 154.618,
+      "end": 156.461,
+      "duration": 1.843
+    },
+    {
+      "id": 43,
+      "scene": "T09_levels",
+      "caption": "Everyone now starts at level ten. Ten years to settle.",
+      "vo": "Everyone now starts at level ten. Ten years to settle.",
+      "start": 156.761,
+      "end": 159.777,
+      "duration": 3.016
+    },
+    {
+      "id": 44,
+      "scene": "T09_levels",
+      "caption": "But there are shortcuts.",
+      "vo": "But there are shortcuts.",
+      "start": 160.077,
+      "end": 161.339,
+      "duration": 1.262
+    },
+    {
+      "id": 45,
+      "scene": "T09_levels",
+      "caption": "Earn over 50,000 pounds a year? Five years.",
+      "vo": "Earn over fifty thousand pounds a year? Five years.",
+      "start": 161.639,
+      "end": 164.098,
+      "duration": 2.459
+    },
+    {
+      "id": 46,
+      "scene": "T09_levels",
+      "caption": "Over 125,000? Just three.",
+      "vo": "Over a hundred and twenty-five thousand? Just three.",
+      "start": 164.398,
+      "end": 166.806,
+      "duration": 2.408
+    },
+    {
+      "id": 47,
+      "scene": "T09_levels",
+      "caption": "A speed run, if you can afford it.",
+      "vo": "A speed run, if you can afford it.",
+      "start": 167.106,
+      "end": 168.606,
+      "duration": 1.5
+    },
+    {
+      "id": 48,
+      "scene": "T09_levels",
+      "caption": "Care workers get a special pass.",
+      "vo": "Care workers get a special pass.",
+      "start": 168.906,
+      "end": 170.531,
+      "duration": 1.625
+    },
+    {
+      "id": 49,
+      "scene": "T09_levels",
+      "caption": "They keep the five-year route if they earn at least 25,000 pounds and follow their visa rules.",
+      "vo": "They keep the five-year route if they earn at least twenty-five thousand pounds and follow their visa rules.",
+      "start": 170.831,
+      "end": 175.606,
+      "duration": 4.775
+    },
+    {
+      "id": 50,
+      "scene": "T10_penalties",
+      "caption": "But there are penalties too.",
+      "vo": "But there are penalties too.",
+      "start": 176.406,
+      "end": 177.858,
+      "duration": 1.452
+    },
+    {
+      "id": 51,
+      "scene": "T10_penalties",
+      "caption": "Most refugees face twenty years, or ten if they work or study.",
+      "vo": "Most refugees face twenty years, or ten if they work or study.",
+      "start": 178.158,
+      "end": 181.821,
+      "duration": 3.663
+    },
+    {
+      "id": 52,
+      "scene": "T10_penalties",
+      "caption": "And people who came illegally, like on small boats, could wait up to thirty.",
+      "vo": "And people who came illegally, like on small boats, could wait up to thirty.",
+      "start": 182.121,
+      "end": 185.979,
+      "duration": 3.858
+    },
+    {
+      "id": 53,
+      "scene": "T11_retro",
+      "caption": "And here's the part that really upset people.",
+      "vo": "And here's the part that really upset people.",
+      "start": 186.779,
+      "end": 188.846,
+      "duration": 2.066
+    },
+    {
+      "id": 54,
+      "scene": "T11_retro",
+      "caption": "These rules also apply to people who are already living in the UK.",
+      "vo": "These rules also apply to people who are already living in the UK.",
+      "start": 189.146,
+      "end": 192.365,
+      "duration": 3.219
+    },
+    {
+      "id": 55,
+      "scene": "T11_retro",
+      "caption": "Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves.",
+      "vo": "Imagine planning your whole life around a five-year promise, and then the finish line just... quietly moves.",
+      "start": 192.665,
+      "end": 199.916,
+      "duration": 7.252
+    },
+    {
+      "id": 56,
+      "scene": "T11_retro",
+      "caption": "More than half a million people are expected to wait longer than they planned.",
+      "vo": "More than half a million people are expected to wait longer than they planned.",
+      "start": 200.216,
+      "end": 203.629,
+      "duration": 3.413
+    },
+    {
+      "id": 57,
+      "scene": "T12_rush",
+      "caption": "And people noticed.",
+      "vo": "And people noticed.",
+      "start": 204.429,
+      "end": 205.485,
+      "duration": 1.056
+    },
+    {
+      "id": 58,
+      "scene": "T12_rush",
+      "caption": "Settlement grants recently reached their highest level since 2010, with almost 200,000 people trying to get in before the rules change.",
+      "vo": "Settlement grants recently reached their highest level since twenty ten, with almost two hundred thousand people trying to get in before the rules change.",
+      "start": 205.785,
+      "end": 213.212,
+      "duration": 7.427
+    },
+    {
+      "id": 59,
+      "scene": "T12_rush",
+      "caption": "A bit like a sale ending at midnight. Except the prize is your future.",
+      "vo": "A bit like a sale ending at midnight. Except the prize is your future.",
+      "start": 213.512,
+      "end": 217.075,
+      "duration": 3.563
+    },
+    {
+      "id": 60,
+      "scene": "T13_twist",
+      "caption": "But here's the most surprising part.",
+      "vo": "But here's the most surprising part.",
+      "start": 217.875,
+      "end": 219.485,
+      "duration": 1.611
+    },
+    {
+      "id": 61,
+      "scene": "T13_twist",
+      "caption": "Net migration has already dropped.",
+      "vo": "Net migration has already dropped.",
+      "start": 219.785,
+      "end": 221.489,
+      "duration": 1.703
+    },
+    {
+      "id": 62,
+      "scene": "T13_twist",
+      "caption": "In the year to June 2026, it fell to around 77,000. The lowest since 1997, if you leave out the Covid years.",
+      "vo": "In the year to June twenty twenty-six, it fell to around seventy-seven thousand. The lowest since nineteen ninety-seven, if you leave out the Covid years.",
+      "start": 221.789,
+      "end": 230.036,
+      "duration": 8.248
+    },
+    {
+      "id": 63,
+      "scene": "T13_twist",
+      "caption": "So, if the numbers are already down... why the tough new rules?",
+      "vo": "So, if the numbers are already down... why the tough new rules?",
+      "start": 230.336,
+      "end": 234.096,
+      "duration": 3.76
+    },
+    {
+      "id": 64,
+      "scene": "T14_debate",
+      "caption": "The government says it's about the future, about making sure the 1.6 million people in line have truly earned their place.",
+      "vo": "The government says it's about the future, about making sure the one point six million people in line have truly earned their place.",
+      "start": 234.896,
+      "end": 241.437,
+      "duration": 6.54
+    },
+    {
+      "id": 65,
+      "scene": "T14_debate",
+      "caption": "Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy.",
+      "vo": "Critics say it's unfair on ordinary workers, carers and refugees, while making it easier for the wealthy.",
+      "start": 241.737,
+      "end": 247.389,
+      "duration": 5.652
+    },
+    {
+      "id": 66,
+      "scene": "T14_debate",
+      "caption": "And Reform UK says it still doesn't go far enough.",
+      "vo": "And Reform UK says it still doesn't go far enough.",
+      "start": 247.689,
+      "end": 250.384,
+      "duration": 2.695
+    },
+    {
+      "id": 67,
+      "scene": "T14_debate",
+      "caption": "The official rules are expected in December 2026, with changes starting from January 2027 and continuing into 2028.",
+      "vo": "The official rules are expected in December twenty twenty-six, with changes starting from January twenty twenty-seven and continuing into twenty twenty-eight.",
+      "start": 250.684,
+      "end": 259.714,
+      "duration": 9.031
+    },
+    {
+      "id": 68,
+      "scene": "T15_close",
+      "caption": "So, what do you think?",
+      "vo": "So, what do you think?",
+      "start": 260.514,
+      "end": 262.094,
+      "duration": 1.58
+    },
+    {
+      "id": 69,
+      "scene": "T15_close",
+      "caption": "Is this Britain taking back control?",
+      "vo": "Is this Britain taking back control?",
+      "start": 262.394,
+      "end": 264.474,
+      "duration": 2.08
+    },
+    {
+      "id": 70,
+      "scene": "T15_close",
+      "caption": "Or is it moving the goalposts on people who already built their lives there?",
+      "vo": "Or is it moving the goalposts on people who already built their lives there?",
+      "start": 264.774,
+      "end": 268.125,
+      "duration": 3.351
+    },
+    {
+      "id": 71,
+      "scene": "T15_close",
+      "caption": "Tell me in the comments. I'd genuinely love to know.",
+      "vo": "Tell me in the comments. I'd genuinely love to know.",
+      "start": 268.425,
+      "end": 271.151,
+      "duration": 2.726
+    },
+    {
+      "id": 72,
+      "scene": "T15_close",
+      "caption": "And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London.",
+      "vo": "And if you enjoyed this, like, subscribe, and maybe share it with that one friend who keeps saying they're moving to London.",
+      "start": 271.451,
+      "end": 277.506,
+      "duration": 6.055
+    },
+    {
+      "id": 73,
+      "scene": "T15_close",
+      "caption": "See you in the next one.",
+      "vo": "See you in the next one.",
+      "start": 277.806,
+      "end": 278.851,
+      "duration": 1.045
+    }
+  ]
+}
