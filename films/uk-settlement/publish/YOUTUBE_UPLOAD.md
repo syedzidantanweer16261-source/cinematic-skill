@@ -90,7 +90,7 @@ UK immigration, indefinite leave to remain, ILR, earned settlement, UK settlemen
 
 ## Pinned comment
 
-> Quick clarifications: the care worker 5-year route only covers people who joined before May 2025, and the record 200k settlement grants were in the year to June 2026 (the 240k figure for the year to September is the highest since 2010). UPDATE 10 Dec 2026: the first phase is now law-in-waiting (HC 791). For Skilled Workers, the 10-year standard starts 27 January 2027, with a transitional 5-year route for some. Other routes follow in 2027–2028. This isn't legal advice, so check gov.uk or an adviser about your own case.
+> Quick clarifications: the care worker 5-year route only covers people who joined before May 2025, and the record 200k settlement grants were in the year to June 2026 (the 240k figure for the year to September is the highest since 2010). UPDATE 10 Dec 2026: the first phase of the rules has now been laid in Parliament (HC 791). For Skilled Workers, the 10-year standard starts 27 January 2027, with a transitional 5-year route for some. Other routes follow in 2027–2028. This isn't legal advice, so check gov.uk or an adviser about your own case.
 >
 > Are you affected by the change? Five years or ten? Tell me below 👇
 
